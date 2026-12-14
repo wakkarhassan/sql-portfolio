@@ -1,5 +1,7 @@
 # Hi, I'm Hassan Khurram
+![My Pic](UWO1154.JPG)
 Data Analytics Student | SQL Learner
+
 
 My Projects:
 1. Student Database
